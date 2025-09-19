@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agence Académique Française Privée (AAFP)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa;
+            scroll-behavior: smooth;
+        }
+        .bg-gradient-blue-red {
+            background: linear-gradient(135deg, #002855 0%, #CC0000 100%);
+        }
+        .text-shadow {
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <!-- Barre de navigation -->
+    <nav class="bg-gradient-blue-red p-4 text-white fixed w-full z-10 shadow-md">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="#accueil" class="flex items-center space-x-2">
+                <!-- Mise à jour du nom du fichier image pour une meilleure compatibilité -->
+                <img src="uploaded://logoaafp.png" alt="Logo AAFP" class="h-10 rounded-lg bg-white p-1">
+                <span class="text-xl font-bold">AAFP</span>
+            </a>
+            <div class="hidden md:flex space-x-6">
+                <a href="#accueil" class="hover:text-gray-300 transition-colors">Accueil</a>
+                <a href="#apropos" class="hover:text-gray-300 transition-colors">À propos</a>
+                <a href="#services" class="hover:text-gray-300 transition-colors">Services</a>
+                <a href="#temoignages" class="hover:text-gray-300 transition-colors">Témoignages</a>
+                <a href="#contact" class="hover:text-gray-300 transition-colors">Contact</a>
+            </div>
+            <button id="menu-button" class="md:hidden">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-gradient-blue-red">
+            <a href="#accueil" class="block py-2 px-4 hover:bg-red-700 transition-colors">Accueil</a>
+            <a href="#apropos" class="block py-2 px-4 hover:bg-red-700 transition-colors">À propos</a>
+            <a href="#services" class="block py-2 px-4 hover:bg-red-700 transition-colors">Services</a>
+            <a href="#temoignages" class="block py-2 px-4 hover:bg-red-700 transition-colors">Témoignages</a>
+            <a href="#contact" class="block py-2 px-4 hover:bg-red-700 transition-colors">Contact</a>
+        </div>
+    </nav>
+
+    <main class="pt-16">
+
+        <!-- Section Accueil -->
+        <section id="accueil" class="relative h-screen flex items-center justify-center text-center bg-gray-800 text-white overflow-hidden">
+            <!-- Mise à jour du nom du fichier image pour une meilleure compatibilité -->
+            <div class="absolute inset-0 z-0 bg-[url('uploaded://480476807_530635660041032_1450740289956761656_n.jpg')] bg-cover bg-center">
+                <div class="absolute inset-0 bg-black opacity-60"></div>
+            </div>
+            <div class="relative z-10 p-6 sm:p-12 md:p-24 rounded-lg max-w-4xl mx-auto">
+                <!-- Mise à jour du nom du fichier image pour une meilleure compatibilité -->
+                <img src="uploaded://logoaafp.png" alt="Logo AAFP" class="mx-auto h-40 mb-8 rounded-lg">
+                <h1 class="text-3xl sm:text-5xl md:text-6xl font-extrabold mb-4 text-shadow">AGENCE ACADÉMIQUE FRANÇAISE PRIVÉE</h1>
+                <p class="text-xl sm:text-2xl md:text-3xl font-light text-shadow">Votre pont vers les études en Europe et au Maroc.</p>
+                <a href="#services" class="mt-8 inline-block px-8 py-4 bg-red-600 text-white font-bold rounded-full hover:bg-red-700 transition-transform transform hover:scale-105 shadow-lg">Découvrir nos services</a>
+            </div>
+        </section>
+
+        <!-- Section À propos -->
+        <section id="apropos" class="py-16 bg-white">
+            <div class="container mx-auto px-4 md:px-8 max-w-4xl">
+                <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">À propos de l'AAFP</h2>
+                <div class="text-lg text-gray-700 leading-relaxed space-y-6 text-center md:text-left">
+                    <p>L'Agence Académique Française Privée (AAFP) au Maroc est un établissement intégré dans la structure organisationnelle d'un groupe d'écoles supérieures à Paris, en France. Notre mission est de simplifier le parcours éducatif de chaque étudiant.</p>
+                    <p>Nous sommes dédiés à soutenir, orienter, assister, conseiller et accompagner les étudiants qui souhaitent poursuivre leurs études en Europe et au Maroc. De la première consultation au jour de l'inscription, notre équipe d'experts est à vos côtés à chaque étape.</p>
+                    <p>En plus de nos services d'orientation, l'AAFP est un organisme de formation qui dispense des formations courtes (de 2 à 20 jours), dont certaines certifiantes. Nous aidons les professionnels et les étudiants à acquérir de nouvelles compétences adaptées aux exigences du marché de l'emploi.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Services -->
+        <section id="services" class="py-16 bg-gray-100">
+            <div class="container mx-auto px-4 md:px-8 max-w-6xl">
+                <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Nos Services</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Service 1 : Soutien et Orientation -->
+                    <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow transform hover:-translate-y-2">
+                        <div class="flex justify-center mb-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.838 5.602 10.02 5 9 5c-.75 0-1.4.4-1.9.9l-.6-.6c-.5.5-.9.9-1.4.9-1.3 0-2.5-1.1-2.5-2.5V3.5m16 2.753v13m0-13c1.162.651 1.98 1.253 3 1.253 1.3 0 2.5-1.1 2.5-2.5V3.5m-19 3.75l-4-4m18 4l4-4M3 21h18" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-800 text-center mb-2">Soutien et Orientation</h3>
+                        <p class="text-gray-600 text-center">Nous vous accompagnons pas à pas dans le choix de votre formation et le montage de votre dossier.</p>
+                    </div>
+                    <!-- Service 2 : Formations Certifiantes -->
+                    <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow transform hover:-translate-y-2">
+                        <div class="flex justify-center mb-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 text-blue-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 3h6m-6 3h6" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h12a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V6z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-800 text-center mb-2">Formations Certifiantes</h3>
+                        <p class="text-gray-600 text-center">Découvrez nos formations courtes et certifiantes pour acquérir des compétences clés sur le marché du travail.</p>
+                    </div>
+                    <!-- Service 3 : Préparation au TCF -->
+                    <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow transform hover:-translate-y-2">
+                        <div class="flex justify-center mb-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 text-gray-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-6a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-800 text-center mb-2">Préparation au TCF</h3>
+                        <p class="text-gray-600 text-center">Préparez-vous de manière optimale aux examens du TCF avec notre programme d'experts.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Témoignages -->
+        <section id="temoignages" class="py-16 bg-gray-100">
+            <div class="container mx-auto px-4 md:px-8 max-w-4xl">
+                <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Témoignages</h2>
+                <div class="swiper-container overflow-hidden">
+                    <div class="swiper-wrapper flex flex-nowrap overflow-x-auto snap-x snap-mandatory pb-4">
+                        <!-- Témoignage 1 -->
+                        <div class="swiper-slide snap-start w-full md:w-1/2 lg:w-1/3 flex-shrink-0 p-4">
+                            <div class="bg-white p-6 rounded-lg shadow-md">
+                                <p class="text-gray-600 italic mb-4">"Grâce à l'AAFP, j'ai pu intégrer une école d'ingénieurs à Paris. L'accompagnement a été parfait, du premier rendez-vous jusqu'à mon installation sur place."</p>
+                                <div class="font-semibold text-gray-800">- Fatima Z.</div>
+                                <div class="text-sm text-gray-500">Étudiante en Ingénierie</div>
+                            </div>
+                        </div>
+                        <!-- Témoignage 2 -->
+                        <div class="swiper-slide snap-start w-full md:w-1/2 lg:w-1/3 flex-shrink-0 p-4">
+                            <div class="bg-white p-6 rounded-lg shadow-md">
+                                <p class="text-gray-600 italic mb-4">"La formation en Cybersécurité était de grande qualité. J'ai pu obtenir une certification qui m'a aidé à évoluer dans ma carrière."</p>
+                                <div class="font-semibold text-gray-800">- Youssef A.</div>
+                                <div class="text-sm text-gray-500">Professionnel IT</div>
+                            </div>
+                        </div>
+                        <!-- Témoignage 3 -->
+                        <div class="swiper-slide snap-start w-full md:w-1/2 lg:w-1/3 flex-shrink-0 p-4">
+                            <div class="bg-gray-100 p-6 rounded-lg shadow-md">
+                                <p class="text-gray-600 italic mb-4">"L'équipe AAFP a simplifié toutes les démarches administratives. Mes parents étaient rassurés et moi, je pouvais me concentrer sur mes études."</p>
+                                <div class="font-semibold text-gray-800">- Amine B.</div>
+                                <div class="text-sm text-gray-500">Étudiant en Management</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Contact -->
+        <section id="contact" class="py-16 bg-white">
+            <div class="container mx-auto px-4 md:px-8 max-w-4xl">
+                <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Contactez-nous</h2>
+                <div class="bg-gray-100 p-8 rounded-lg shadow-md md:flex md:space-x-8">
+                    <div class="w-full md:w-1/2 mb-8 md:mb-0">
+                        <form id="contact-form" action="https://formspree.io/f/votre_code_formspree" method="POST" class="space-y-4">
+                            <div>
+                                <label for="nom" class="block text-gray-700 font-semibold mb-2">Nom & Prénom</label>
+                                <input type="text" id="nom" name="Nom & Prénom" class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                            </div>
+                            <div>
+                                <label for="email" class="block text-gray-700 font-semibold mb-2">Email</label>
+                                <input type="email" id="email" name="Email" class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                            </div>
+                            <div>
+                                <label for="message" class="block text-gray-700 font-semibold mb-2">Message</label>
+                                <textarea id="message" name="Message" rows="4" class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" required></textarea>
+                            </div>
+                            <button type="submit" class="w-full py-3 bg-blue-800 text-white font-bold rounded-md hover:bg-blue-900 transition-colors">Envoyer le message</button>
+                        </form>
+                    </div>
+                    <div class="w-full md:w-1/2 space-y-4">
+                        <h3 class="text-xl font-bold text-gray-800">Nos coordonnées</h3>
+                        <p class="text-gray-600">Pour toute question, n'hésitez pas à nous contacter.</p>
+                        <ul class="space-y-2 text-gray-700">
+                            <li><strong>Téléphone :</strong> +212 6 12 88 38 90</li>
+                            <li><strong>Téléphone :</strong> +212 530288646</li>
+                            <li><strong>Email :</strong> <a href="mailto:2afp2023@gmail.com" class="text-blue-600 hover:underline">2afp2023@gmail.com</a></li>
+                            <li><strong>Adresse :</strong> Bd Mohamed V Hay Al Alaouyine N° 25 Appt N° 6 Temara Maroc.</li>
+                            <li><strong>Adresse :</strong> À côté de PLACE MOULAY RACHID, Temara Maroc.</li>
+                        </ul>
+                        <div class="mt-4">
+                            <h3 class="text-lg font-bold text-gray-800 mb-2">Suivez-nous</h3>
+                            <div class="flex space-x-4">
+                                <a href="https://www.facebook.com/profile.php?id=100092838072682" target="_blank" class="text-blue-600 hover:text-blue-800 transition-colors"><svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.04c-5.454 0-9.9 4.446-9.9 9.9 0 5.454 4.446 9.9 9.9 9.9 5.454 0 9.9-4.446 9.9-9.9 0-5.454-4.446-9.9-9.9-9.9zM12 20.352c-4.57 0-8.29-3.72-8.29-8.29 0-4.57 3.72-8.29 8.29-8.29s8.29 3.72 8.29 8.29c0 4.57-3.72 8.29-8.29 8.29zM12 9.074c-1.616 0-2.926 1.31-2.926 2.926s1.31 2.926 2.926 2.926 2.926-1.31 2.926-2.926-1.31-2.926-2.926-2.926zM15.42 12c0 1.88-1.52 3.42-3.42 3.42s-3.42-1.54-3.42-3.42c0-1.88 1.52-3.42 3.42-3.42s3.42 1.54 3.42 3.42z"/></svg></a>
+                                <a href="https://www.linkedin.com/company/segoci/" target="_blank" class="text-blue-600 hover:text-blue-800 transition-colors"><svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.04c-5.454 0-9.9 4.446-9.9 9.9 0 5.454 4.446 9.9 9.9 9.9 5.454 0 9.9-4.446 9.9-9.9 0-5.454-4.446-9.9-9.9-9.9zM12 20.352c-4.57 0-8.29-3.72-8.29-8.29 0-4.57 3.72-8.29 8.29-8.29s8.29 3.72 8.29 8.29c0 4.57-3.72 8.29-8.29 8.29zM12 9.074c-1.616 0-2.926 1.31-2.926 2.926s1.31 2.926 2.926 2.926 2.926-1.31 2.926-2.926-1.31-2.926-2.926-2.926zM15.42 12c0 1.88-1.52 3.42-3.42 3.42s-3.42-1.54-3.42-3.42c0-1.88 1.52-3.42 3.42-3.42s3.42 1.54 3.42 3.42z"/></svg></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-800 text-white py-8 text-center">
+        <div class="container mx-auto">
+            <p>&copy; 2024 Agence Académique Française Privée. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Fonctionnalité du menu mobile
+        const menuButton = document.getElementById('menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Fermer le menu mobile lors d'un clic sur un lien
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
